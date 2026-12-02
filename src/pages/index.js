@@ -277,7 +277,7 @@ const IndexPage = () => {
                     <p className="text-center">
                         Come chat with us on{" "}
                         <a href="https://discord.gg/SponsorBlock">Discord</a> or{" "}
-                        <a href="https://matrix.to/#/#sponsor:ajay.app?via=ajay.app&via=matrix.org&via=mozilla.org">
+                        <a href="https://matrix.to/#/%23sponsorblock%3Abridge.sponsorblock.org">
                             Matrix
                         </a>
                         .
