@@ -117,7 +117,7 @@ const Layout = ({ children }) => {
 
                     <li>
                         <a
-                            href="https://matrix.to/#/#sponsor:ajay.app?via=ajay.app&via=matrix.org&via=mozilla.org"
+                            href="https://matrix.to/#/%23sponsorblock%3Abridge.sponsorblock.org"
                             className="nav-link"
                             title="Matrix Invite"
                             style={{ height: "28.8px", display: "flex", alignItems: "center" }}
