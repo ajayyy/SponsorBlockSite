@@ -9,6 +9,7 @@ const endpoint = `${API_BASE}/api/wrap`;
 
 const pages = [
     UserIDPage,
+    HelloPage,
     TimeSavedPage,
     TopSubmissions
 ];
@@ -24,8 +25,11 @@ function WrapPage() {
 
         if (userID) {
             fetch(`${endpoint}?year=2026&userID=${userID}`)
-                .then((result) => result.json())
-                .then(setData);
+            .then((result) => result.json())
+            .then((d) => {
+                setData(d);
+                setCurrentPage(1);
+            });
         }
     }, [userID]);
 
@@ -70,6 +74,21 @@ function WrapPage() {
         
     ));
 }
+
+
+function HelloPage(props) {
+    return (
+        <div className={`page ${props.previous ? "previous" : ""} ${props.active ? "active" : ""} ${props.next ? "next" : ""}`}>
+            <div className="title1name">
+                HELLO
+            </div>
+
+            <div className="username">
+                {props.data?.username ?? "whoever you are"} !1!
+            </div>
+        </div>
+    )
+};
 
 function TimeSavedPage(props) {
     const timeSaved = props.data?.sponsorBlock?.totalMinutesSaved;
@@ -122,7 +141,6 @@ function UserIDPage(props) {
                     onClick={() => {
                         if (userIDValue) {
                             props.setUserID(userIDValue);
-                            props.setCurrentPage(1);
                         }
                     }}>
                     <div className={"option-button side-by-side inline"}>

@@ -53,6 +53,26 @@ body {
     transform: rotate(10deg) scale(0.8);
 }
 
+.page .title1name {
+    transform: translateY(-500px) rotate(30deg);
+    transition: transform 2s ease-in-out;
+    font-size: 50px;
+    font-family: Papyrus;
+}
+.page.active .title1name {
+    transform: translateY(0) rotate(-5deg);
+}
+.page .username {
+    transform: translateY(1000px) rotate(-100deg);
+    transition: transform 1s ease-in-out 1s;
+    font-size: 80px;
+    font-family: 'Comic Sans';
+    color: pink;
+}
+.page.active .username {
+    transform: translateY(0) rotate(5deg);
+}
+
 .page .title1 {
     transform: scale(0) rotate3d(1, 1, 1, 45deg);
     transition: transform 2s ease-in-out;
