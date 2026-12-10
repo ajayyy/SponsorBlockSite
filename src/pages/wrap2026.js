@@ -11,7 +11,8 @@ const pages = [
     UserIDPage,
     HelloPage,
     TimeSavedPage,
-    TopSubmissions
+    TopSubmission,
+    TopChannel
 ];
 
 function WrapPage() {
@@ -178,7 +179,7 @@ function getStatement(timeSaved) {
     }
 }
 
-function TopSubmissions(props) {
+function TopSubmission(props) {
     const topSubmissions = props.data?.sponsorBlock?.topSubmissions ?? [];
     return (
         <div className={`page ${props.previous ? "previous" : ""} ${props.active ? "active" : ""} ${props.next ? "next" : ""}`}>
@@ -192,6 +193,29 @@ function TopSubmissions(props) {
                 <div>
                     <div className="submissions">
                         {topSubmissions[0]?.max?.toLocaleString()} views
+                        <span className="red-ex">!!1!</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    )
+};
+
+function TopChannel(props) {
+    const topSubmission = (props.data?.sponsorBlock?.submissionsPerChannel ?? [])[0];
+
+    return (
+        <div className={`page ${props.previous ? "previous" : ""} ${props.active ? "active" : ""} ${props.next ? "next" : ""}`}>
+            <div className="title1">
+                Looks like you hated <span>someone....</span>
+            </div>
+
+            <div className="topSubmissions">
+                <img src={`https://unavatar.io/youtube/${topSubmission?.channelID}`} width={300}/>
+
+                <div>
+                    <div className="submissions">
+                        {topSubmission?.count?.toLocaleString()} submissions
                         <span className="red-ex">!!1!</span>
                     </div>
                 </div>
