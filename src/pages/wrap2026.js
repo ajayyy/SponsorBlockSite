@@ -155,7 +155,7 @@ function getStatement(timeSaved) {
     } else if (timeSaved < 60 * 24 * 365 * 1.5) {
         return "Huh, more than the whole year?";
     } else {
-        return "That probably means you're a loser";
+        return "That probably means you're a a well respected and good natured contributor";
     }
 }
 

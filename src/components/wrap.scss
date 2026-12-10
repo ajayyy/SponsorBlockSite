@@ -3,6 +3,8 @@ body {
     background-size: cover;
     color: white !important;
     animation: 1s background-filter infinite alternate;
+
+    overflow-x: hidden;
 }
 
 @keyframes background-filter {
