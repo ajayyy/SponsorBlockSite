@@ -126,6 +126,47 @@ body {
     transform: scale(1) rotate3d(1, 0, 1, 0deg);
 }
 
+.page .title1 span {
+    display: inline-block;
+    transform: scale(0) rotate3d(1, 1, 1, 65deg);
+    transition: transform 2s ease-in-out;
+}
+.page.active .title1 span {
+    transform: scale(1) rotate3d(1, 0, 1, -25deg);
+}
+
+.page .topSubmissions {
+    transform: scale(0) rotate(530deg);
+    transition: transform 1s ease-in-out 2s;
+
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+.page.active .topSubmissions {
+    transform: scale(1) rotate(-5deg);
+}
+
+.page .topSubmissions iframe {
+    border: none;
+}
+
+.page .topSubmissions span {
+    display: inline-block;
+}
+
+.page .topSubmissions .red-ex {
+    transform: rotate(900deg);
+    transition: transform 3s ease-in-out 3s;
+    color: red;
+    font-size: 50px;
+    margin-left: 10px;
+}
+.page.active .topSubmissions .red-ex {
+    transform: rotate(-30deg);
+    color: red;
+}
+
 .option-link {
     text-decoration: none;
 }

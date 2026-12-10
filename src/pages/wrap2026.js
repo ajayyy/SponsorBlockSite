@@ -10,6 +10,7 @@ const endpoint = `${API_BASE}/api/wrap`;
 const pages = [
     UserIDPage,
     TimeSavedPage,
+    TopSubmissions
 ];
 
 function WrapPage() {
@@ -22,7 +23,7 @@ function WrapPage() {
         setCurrentPage(0);
 
         if (userID) {
-            fetch(`${endpoint}?year=alltime&userID=${userID}`)
+            fetch(`${endpoint}?year=2026&userID=${userID}`)
                 .then((result) => result.json())
                 .then(setData);
         }
@@ -159,10 +160,24 @@ function getStatement(timeSaved) {
     }
 }
 
-function Page2(props) {
+function TopSubmissions(props) {
+    const topSubmissions = props.data?.sponsorBlock?.topSubmissions ?? [];
     return (
         <div className={`page ${props.previous ? "previous" : ""} ${props.active ? "active" : ""} ${props.next ? "next" : ""}`}>
-            ASASKJA
+            <div className="title1">
+                Where did you <span>submit??</span>
+            </div>
+
+            <div className="topSubmissions">
+                <iframe src={`https://www.youtube.com/embed/${topSubmissions[0]?.videoID}`} />
+
+                <div>
+                    <div className="submissions">
+                        {topSubmissions[0]?.max?.toLocaleString()} views
+                        <span className="red-ex">!!1!</span>
+                    </div>
+                </div>
+            </div>
         </div>
     )
 };
