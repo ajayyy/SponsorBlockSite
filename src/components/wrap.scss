@@ -1,0 +1,153 @@
+body {
+    background-image: url("/wrap/filler-plus-gradiant-2.svg");
+    background-size: cover;
+    color: white !important;
+    animation: 1s background-filter infinite alternate;
+}
+
+@keyframes background-filter {
+    from {
+        backdrop-filter: hue-rotate(0deg);
+    }
+
+    to {
+        backdrop-filter: hue-rotate(30deg);
+    }
+}
+
+.container {
+    position: relative;
+}
+
+.page {
+    position: absolute;
+    transition: left 1s ease-in-out, transform 1s ease-in-out;
+    left: 0;
+    border-radius: 70px;
+    margin: 15px;
+
+    display: flex;
+    align-items: center;
+    // justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+
+    background-color: #0000002f;
+
+    height: 600px;
+    padding: 50px;
+
+    width: 75%;
+}
+
+.page.previous {
+    left: -100vw;
+    transform: rotate(-10deg) scale(0.8);
+}
+
+.page.next {
+    left: 100vw;
+
+    transform: rotate(10deg) scale(0.8);
+}
+
+.page .title1 {
+    transform: scale(0) rotate3d(1, 1, 1, 45deg);
+    transition: transform 2s ease-in-out;
+    font-size: 60px;
+    font-family: Papyrus;
+}
+.page.active .title1 {
+    transform: scale(1) rotate3d(1, 0, 1, 5deg);
+}
+
+.page .time {
+    transform: scale(0) rotate3d(1, 1, 1, -45deg);
+    transition: transform 1s ease-in-out 2s;
+    font-size: 40px;
+    font-family: 'Comic Sans MS';
+    text-align: center;
+}
+.page.active .time {
+    transform: scale(1) rotate3d(1, 0, 1, -5deg);
+}
+
+.page .time span {
+    display: inline-block;
+    transform: scale(0);
+    margin: 10px;
+}
+
+.page .years {
+    transition: transform 0.5s ease-in-out 2.5s;
+}
+.page.active .years {
+    transform: scale(1) rotate(0deg);
+}
+.page .days {
+    transition: transform 0.5s ease-in-out 2.6s;
+}
+.page.active .days {
+    transform: scale(1) rotate(3deg);
+}
+.page .hours {
+    transition: transform 0.3s ease-in-out 2.7s;
+}
+.page.active .hours {
+    transform: scale(1) rotate(0deg);
+}
+.page .minutes {
+    transition: transform 0.3s ease-in-out 2.9s;
+}
+.page.active .minutes {
+    transform: scale(1) rotate(-2deg);
+}
+
+.page .title2 {
+    transform: scale(0) rotate3d(1, 1, 1, 45deg);
+    transition: transform 1s ease-in-out 3s;
+    font-size: 60px;
+    font-family: Papyrus;
+}
+.page.active .title2 {
+    transform: scale(1) rotate3d(1, 0, 1, 5deg);
+}
+
+.page .subtitle {
+    transform: scale(0) rotate3d(1, 1, 1, -360deg);
+    transition: transform 1s ease-in-out 4s;
+    font-size: 30px;
+    font-weight: bold;
+    font-family: 'Comic Sans MS';
+}
+.page.active .subtitle {
+    transform: scale(1) rotate3d(1, 0, 1, 0deg);
+}
+
+.option-link {
+    text-decoration: none;
+}
+
+.option-button {
+    cursor: pointer;
+
+    background-color: #ca1a0e;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: white;
+    border-radius: 5px;
+    font-size: 14px;
+
+    width: max-content;
+}
+
+.userIDBox {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.option-text-box {
+    width: 400px;
+}
