@@ -1,10 +1,11 @@
-body {
+.wrap2026 {
     background-image: url("/wrap/filler-plus-gradiant-2.svg");
     background-size: cover;
     color: white !important;
     animation: 1s background-filter infinite alternate;
 
     overflow-x: hidden;
+    position: relative;
 }
 
 @keyframes background-filter {
@@ -17,7 +18,7 @@ body {
     }
 }
 
-.container {
+.wrap2026 .container {
     position: relative;
 }
 

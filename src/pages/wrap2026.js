@@ -232,4 +232,6 @@ function Page3(props) {
     )
 };
 
+export const Head = () => <body className="wrap2026" />
+
 export default WrapPage;
